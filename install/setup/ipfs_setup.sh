@@ -60,7 +60,10 @@ echo ">>> Optimisation de la couche IPFS..."
 ipfs config --json Plugins.Plugins.telemetry.Config '{"Mode": "off"}'
 ipfs config --json AutoConf.Enabled false
 ipfs config --json DNS.Resolvers '{}'
-ipfs config --json Routing.AcceleratedDHTClient true
+# Client DHT accéléré : désactivé. Sur le réseau privé des stations (swarm.key) son recensement initial ne trouve aucun pair
+# (« ipfs stats dht » : 0 peers, « ipfs stats provide » : offline) : rien n'est annoncé et les passerelles ne trouvent plus
+# les CID publiés par cette station. Le client DHT standard rejoint le réseau par les stations d'amorçage.
+ipfs config --json Routing.AcceleratedDHTClient false
 ipfs config --json Ipns.UsePubsub true
 ipfs config --json Swarm.RelayClient.Enabled true
 ipfs config --json Swarm.RelayService.Enabled true
