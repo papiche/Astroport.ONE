@@ -1,12 +1,13 @@
 # UPlanet Swarm Bootstrap Stations # ORIGIN DOMAIN - bloc 0.0
-# https://ipfs.copylaradio.com ipfs.copylaradio.com
+# Stations ORIGIN migrées vers astroportd (kubo, port 4001 : le 4101 est celui du maillage astroportd, pas de kubo)
 #################################################################
-# astroport.libra.copylaradio.com # 
-/ip4/149.102.158.67/tcp/4001/p2p/12D3KooWM6jEPqDEgnjmTjnB4vCBkGoQp7rtS5m9mpikSHoDD581
+# libra (qo-op.com, libra.copylaradio.com) : IPv4 publique, pas d'IPv6
+/ip4/149.102.158.67/tcp/4001/p2p/12D3KooWMbbWfSd8vq4eUKkhpnLh3ZMzgTghnH1fJ7bxfqmyNCkv
+/ip4/149.102.158.67/udp/4001/quic-v1/p2p/12D3KooWMbbWfSd8vq4eUKkhpnLh3ZMzgTghnH1fJ7bxfqmyNCkv
 
 ### UPLanet ORIGIN : OFFICIAL ASTROPORT.ONE RELAYS #######################
-/dnsaddr/ipfs.sagittarius.copylaradio.com/p2p/12D3KooWAvWWWtscBjFwybk8WSr2tmiwDtvNzJEh8vwyFntbpxPX
-/dnsaddr/ipfs.guenoel.fr/p2p/12D3KooWJRBjm6RHfse7oTMkSsvBk7XNKTTWQozoDZAFLSPRKPXt
+/dnsaddr/scorpio.copylaradio.com/p2p/12D3KooWHmnfMLF1YPjKsNnRgrGiwPGijnxxvNJucQZM19838Rg5
+/dnsaddr/astroport.guenoel.fr/p2p/12D3KooWLi29E5ZmQs4Rqu3p1ajKnhtn1nScQyM25xnRs6WSqSMS
 
 #################################################################
 ###### ADD YOUR NODE TO OFFICIAL ASTROPORT BOOSTRAP LIST !!!
